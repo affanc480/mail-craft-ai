@@ -1,0 +1,185 @@
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 48px var(--margin-mobile) 80px;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 64px var(--margin-desktop) 96px;
+  }
+}
+
+.content {
+  width: 100%;
+  max-width: 1020px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.headerIcon {
+  font-size: 32px;
+  color: var(--color-outline);
+  margin-bottom: 8px;
+}
+
+.title {
+  color: var(--color-primary);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 32px;
+  }
+}
+
+.subtitle {
+  color: var(--color-on-surface-variant);
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 30rem;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 800px) {
+  .grid {
+    grid-template-columns: 1.6fr 1fr;
+  }
+}
+
+.formCard {
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+@media (min-width: 768px) {
+  .formCard {
+    padding: 36px;
+  }
+}
+
+.fieldRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 520px) {
+  .fieldRow {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-on-surface-variant);
+}
+
+.input,
+.textarea {
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-md);
+  padding: 11px 14px;
+  font-size: 14px;
+  color: var(--color-on-surface);
+  background: var(--color-surface-container-lowest);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.textarea {
+  resize: vertical;
+  font-family: var(--font-sans);
+}
+
+.input:focus,
+.textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(31, 58, 95, 0.1);
+}
+
+.successState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 24px 0;
+}
+
+.successState .material-symbols-outlined {
+  font-size: 40px;
+  color: #1e7d3c;
+  margin-bottom: 4px;
+}
+
+.successState h2 {
+  color: var(--color-primary);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.successState p {
+  color: var(--color-on-surface-variant);
+  font-size: 14px;
+  max-width: 26rem;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.channelCard {
+  background: var(--color-surface-container-low);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.channelIcon {
+  color: var(--color-primary);
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.channelTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+}
+
+.channelDetail {
+  font-size: 13px;
+  color: var(--color-on-surface-variant);
+}

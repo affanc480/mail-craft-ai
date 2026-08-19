@@ -1,0 +1,560 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px var(--margin-mobile) 80px;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 64px var(--margin-desktop) 96px;
+  }
+}
+
+.content {
+  width: 100%;
+  max-width: 1020px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.title {
+  color: var(--color-primary);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 12px;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 34px;
+  }
+}
+
+.subtitle {
+  color: var(--color-on-surface-variant);
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 34rem;
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--color-surface-container-lowest);
+  border: 1px solid rgba(196, 198, 207, 0.3);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
+  padding: 32px 24px;
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: 40px;
+  }
+}
+
+.cardInner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+@media (min-width: 560px) {
+  .twoCol {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.label {
+  color: var(--color-on-surface);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.optional {
+  color: var(--color-outline);
+  font-weight: 500;
+}
+
+.input,
+.textarea,
+.select {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  font-family: inherit;
+  color: var(--color-on-surface);
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-md);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.select {
+  cursor: pointer;
+}
+
+.textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--color-outline);
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(31, 58, 95, 0.1);
+}
+
+.chipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background: var(--color-surface-container-low);
+  color: var(--color-on-surface-variant);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-full);
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.chip:hover {
+  border-color: var(--color-primary);
+}
+
+.chipActive {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-color: var(--color-primary);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding-top: 4px;
+}
+
+.buttonRow {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  width: 100%;
+}
+
+@media (min-width: 480px) {
+  .buttonRow {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+  }
+}
+
+/* Single free-form result card (summarizer, tone changer, subject
+   generator, negotiation assistant, missing-info checker, etc.) */
+.resultCard {
+  margin-top: 32px;
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.resultHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.resultHeaderBadge {
+  margin-left: auto;
+}
+
+.resultIcon {
+  color: var(--color-primary);
+  background: var(--color-surface-container-low);
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.resultLabel {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-outline);
+  margin-bottom: 2px;
+}
+
+.resultSubject {
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.resultBody {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: inherit;
+  color: var(--color-on-surface);
+  font-size: 15px;
+  line-height: 1.7;
+  background: var(--color-surface-container-low);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+}
+
+.resultActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.copyButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: 1px solid var(--color-outline-variant);
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  transition: background 0.15s ease;
+}
+
+.copyButton .material-symbols-outlined {
+  font-size: 17px;
+}
+
+.copyButton:hover,
+.copyButton:focus-visible {
+  background: var(--color-surface-container-low);
+}
+
+/* Multi-section result grid (insights, question extractor, missing info) */
+.results {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .results {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.resultsSingleCol {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.resultSection {
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-primary);
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.sectionTitle .material-symbols-outlined {
+  font-size: 20px;
+}
+
+.sectionCount {
+  margin-left: auto;
+  background: var(--color-surface-container-low);
+  color: var(--color-on-surface-variant);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: var(--radius-full);
+}
+
+.itemList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+}
+
+.item {
+  position: relative;
+  padding-left: 16px;
+  color: var(--color-on-surface);
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+.item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-secondary-container);
+}
+
+.emptyState {
+  color: var(--color-outline);
+  font-size: 14px;
+  font-style: italic;
+}
+
+.itemRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.itemRow .copyButton {
+  flex-shrink: 0;
+  padding: 8px 12px;
+}
+
+/* Badge / severity chip — risk detector, intent urgency, etc. */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.badgeHigh {
+  background: rgba(197, 47, 47, 0.12);
+  color: #c52f2f;
+}
+
+.badgeMedium {
+  background: rgba(191, 130, 12, 0.14);
+  color: #a3690a;
+}
+
+.badgeLow {
+  background: rgba(38, 130, 79, 0.12);
+  color: #26824f;
+}
+
+.badgeNeutral {
+  background: var(--color-surface-container-low);
+  color: var(--color-on-surface-variant);
+}
+
+/* Key/value fact rows — intent detector, negotiation assistant */
+.factGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 560px) {
+  .factGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.factRow {
+  background: var(--color-surface-container-low);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+}
+
+.factRowSpaced {
+  margin-top: 12px;
+}
+
+.factLabel {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-outline);
+  margin-bottom: 4px;
+}
+
+.factValue {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+/* Perspective cards — recipient simulator */
+.perspectiveGrid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 768px) {
+  .perspectiveGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.perspectiveCard {
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.perspectiveHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.perspectiveIcon {
+  color: var(--color-primary);
+  background: var(--color-surface-container-low);
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.perspectiveTitle {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+}
+
+.perspectiveText {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-on-surface-variant);
+}
+
+/* Metric tiles — read-time optimizer */
+.metricRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 560px) {
+  .metricRow {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.metricTile {
+  background: var(--color-surface-container-low);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  text-align: center;
+}
+
+.metricValue {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.metricLabel {
+  font-size: 12.5px;
+  color: var(--color-on-surface-variant);
+  margin-top: 4px;
+}
+
+.meterTrack {
+  width: 100%;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-container-low);
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.meterFill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  transition: width 0.4s ease;
+}
+/* Hide scrollbar but keep scrolling */
+:global(*) {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+:global(*)::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}

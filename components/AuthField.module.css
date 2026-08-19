@@ -1,0 +1,59 @@
+.inputWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.inputWrap input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+}
+
+.inputIcon {
+  position: absolute;
+  left: 1rem;
+  display: flex;
+  align-items: center;
+  color: #94a3b8;
+  pointer-events: none;
+}
+
+.inputIcon .material-symbols-outlined {
+  font-size: 1.3rem;
+}
+
+.withIcon {
+  padding-left: 3rem !important;
+}
+
+.withToggle {
+  padding-right: 3rem !important;
+}
+
+.toggleBtn {
+  position: absolute;
+  right: 0.6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  background: none;
+  border: none;
+  border-radius: 0.4rem;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.toggleBtn:hover,
+.toggleBtn:focus-visible {
+  color: #475569;
+  background-color: #f1f5f9;
+}
+
+.toggleBtn .material-symbols-outlined {
+  font-size: 1.3rem;
+}

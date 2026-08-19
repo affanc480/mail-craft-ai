@@ -1,0 +1,224 @@
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+  min-height: 100%;
+  background-color: #f8fafc;
+  color: #0f172a;
+  padding: 1.75rem 2rem 3rem;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pageInner {
+  width: 100%;
+  max-width: none;
+}
+
+.header {
+  margin-bottom: 2.5rem;
+  animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #031b33;
+  margin-bottom: 0.35rem;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.section {
+  margin-bottom: 2rem;
+  width: 100%;
+  animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.1s backwards;
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #031b33;
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 0.9rem;
+}
+
+.sectionTitle .material-symbols-outlined {
+  font-size: 1.25rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.toggleRow + .toggleRow {
+  padding-top: 1.25rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.toggleLabel {
+  color: #031b33;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.toggleHint {
+  color: #64748b;
+  font-size: 0.8rem;
+  margin-top: 0.2rem;
+  line-height: 1.5;
+}
+
+.toggle {
+  flex-shrink: 0;
+  width: 44px;
+  height: 25px;
+  border-radius: 9999px;
+  background: #cbd5e1;
+  position: relative;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.toggle::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: left 0.15s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.toggleOn {
+  background: #031b33;
+}
+
+.toggleOn::after {
+  left: 22px;
+}
+
+.maintenanceBanner {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  background-color: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 0.6rem;
+  padding: 0.9rem 1rem;
+  color: #92400e;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.maintenanceBanner .material-symbols-outlined {
+  flex-shrink: 0;
+  font-size: 1.2rem;
+}
+
+.linkCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.linkCard:hover,
+.linkCard:focus-visible {
+  box-shadow: 0 4px 12px rgba(3, 27, 51, 0.08);
+  transform: translateY(-1px);
+}
+
+.linkCardLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.linkCardIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.6rem;
+  background-color: #f1f5f9;
+  color: #031b33;
+  flex-shrink: 0;
+}
+
+.linkCardTitle {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #031b33;
+}
+
+.linkCardHint {
+  font-size: 0.78rem;
+  color: #64748b;
+  margin-top: 0.1rem;
+}
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.toast {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background-color: #031b33;
+  color: #ffffff;
+  padding: 0.85rem 1.15rem;
+  border-radius: 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(3, 27, 51, 0.25);
+  z-index: 300;
+  animation: toastIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.toast .material-symbols-outlined {
+  color: #4ade80;
+  font-size: 1.2rem;
+}

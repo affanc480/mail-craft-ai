@@ -1,0 +1,250 @@
+/* Dedicated stylesheet for the Admin Portal header. Split out from
+   DashboardHeader.module.css so admin-only changes (no search, no
+   notification bell) never affect the real user Dashboard header. */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.85rem 2rem;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  border-bottom: 1px solid var(--color-outline-variant, #e2e8f0);
+  box-shadow: var(--shadow-1);
+}
+
+@media (max-width: 900px) {
+  .header {
+    display: none;
+  }
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  flex-shrink: 0;
+}
+
+.titleIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  flex-shrink: 0;
+  border-radius: var(--radius-md, 0.5rem);
+  background: var(--color-surface-container-low, #f2f4f7);
+  border: 1px solid var(--color-outline-variant, #e2e8f0);
+  color: var(--color-primary, #032448);
+}
+
+.titleIcon .material-symbols-outlined {
+  font-size: 1.15rem;
+}
+
+.title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #031b33;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spacer {
+  flex: 1;
+  min-width: 0.75rem;
+}
+
+/* --- Profile dropdown --- */
+
+.profileWrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.profileButton {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.3rem 0.65rem 0.3rem 0.3rem;
+  border-radius: var(--radius-md, 0.5rem);
+  border: 1px solid transparent;
+  background: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.profileButton:hover,
+.profileButton[aria-expanded="true"] {
+  background: var(--color-surface-container-low, #f2f4f7);
+  border-color: var(--color-outline-variant, #e2e8f0);
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  flex-shrink: 0;
+  border-radius: var(--radius-full, 9999px);
+  background: var(--color-primary, #032448);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.profileMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+  min-width: 0;
+  text-align: left;
+}
+
+.profileName {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #031b33;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 9rem;
+}
+
+.profilePlan {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--color-secondary, #7b5800);
+}
+
+.chevron {
+  font-size: 1.1rem;
+  color: var(--color-outline, #74777f);
+  transition: transform 0.2s ease;
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.profileMenu {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  min-width: 230px;
+  background: var(--color-surface-container-lowest, #ffffff);
+  border: 1px solid var(--color-outline-variant, #e2e8f0);
+  border-radius: var(--radius-lg, 1rem);
+  box-shadow: var(--shadow-3);
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  z-index: 70;
+  animation: dropdownIn 0.15s ease;
+}
+
+.profileMenuHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.4rem 0.5rem 0.6rem;
+}
+
+.profileMenuInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.profileMenuName {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #031b33;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profileMenuEmail {
+  font-size: 0.72rem;
+  color: var(--color-outline, #74777f);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profileMenuDivider {
+  height: 1px;
+  background: var(--color-outline-variant, #eef0f3);
+  margin: 0.25rem 0.2rem;
+}
+
+.profileMenuItem {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.55rem 0.6rem;
+  border-radius: var(--radius-md, 0.5rem);
+  color: #43474e;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.profileMenuItem .material-symbols-outlined {
+  font-size: 1.15rem;
+  color: var(--color-outline, #74777f);
+}
+
+.profileMenuItem:hover,
+.profileMenuItem:focus-visible {
+  background: var(--color-surface-container-low, #f2f4f7);
+  color: #031b33;
+}
+
+.logoutMenuItem {
+  color: #dc2626;
+}
+
+.logoutMenuItem .material-symbols-outlined {
+  color: #dc2626;
+}
+
+.logoutMenuItem:hover,
+.logoutMenuItem:focus-visible {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+@keyframes dropdownIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1000px) {
+  .profileMeta {
+    display: none;
+  }
+}

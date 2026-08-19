@@ -1,0 +1,103 @@
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 48px var(--margin-mobile) 80px;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 64px var(--margin-desktop) 96px;
+  }
+}
+
+.content {
+  width: 100%;
+  max-width: 780px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.headerIcon {
+  font-size: 32px;
+  color: var(--color-outline);
+  margin-bottom: 8px;
+}
+
+.title {
+  color: var(--color-primary);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 32px;
+  }
+}
+
+.updated {
+  color: var(--color-on-surface-variant);
+  font-size: 13px;
+}
+
+.body {
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-lg);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+@media (min-width: 768px) {
+  .body {
+    padding: 48px;
+  }
+}
+
+.section h2 {
+  color: var(--color-primary);
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.section p {
+  color: var(--color-on-surface-variant);
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+
+.section ul {
+  margin-top: 8px;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.section li {
+  color: var(--color-on-surface-variant);
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+.section strong {
+  color: var(--color-on-surface);
+}
+
+.section a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.section a:hover,
+.section a:focus-visible {
+  text-decoration: underline;
+}

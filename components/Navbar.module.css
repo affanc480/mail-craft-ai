@@ -1,0 +1,295 @@
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined");
+
+.header {
+  background: var(--color-primary);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: var(--shadow-1);
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 11px var(--margin-mobile);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .inner {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    padding: 11px var(--margin-desktop);
+  }
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.logoMark {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.logoMark img {
+  object-fit: contain;
+}
+
+.brandName {
+  color: var(--color-on-primary);
+  font-weight: 700;
+  font-size: 18px;
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .brandName {
+    font-size: 20px;
+  }
+
+  .logoMark {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+.nav {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+@media (min-width: 768px) {
+  .nav {
+    display: flex;
+  }
+}
+
+.navLink {
+  color: var(--color-on-primary);
+  opacity: .8;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  transition: opacity .2s ease;
+}
+
+.navLink:hover {
+  opacity: 1;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+/* Desktop only */
+
+.desktopOnly {
+  display: none;
+}
+
+@media (min-width:768px) {
+  .desktopOnly {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-secondary-container);
+  color: var(--color-on-secondary-container);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 10px 22px;
+  border-radius: var(--radius-md);
+  transition: .2s;
+}
+
+.ctaButton:hover {
+  transform: translateY(-2px);
+}
+
+.menuToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: none;
+  background: transparent;
+  color: var(--color-on-primary);
+  cursor: pointer;
+}
+
+@media (min-width:768px) {
+  .menuToggle {
+    display: none;
+  }
+}
+
+.mobileNav {
+  display: flex;
+  flex-direction: column;
+  padding: 16px var(--margin-mobile) 20px;
+  gap: 6px;
+  border-top: 1px solid rgba(255, 255, 255, .08);
+}
+
+.mobileNavLink {
+  color: var(--color-on-primary);
+  padding: 12px 4px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.mobileToolsToggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: var(--color-on-primary);
+  padding: 12px 4px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.mobileToolsChevron {
+  font-size: 20px;
+  opacity: 0.8;
+  transition: transform 0.2s ease;
+}
+
+.mobileToolsChevronOpen {
+  transform: rotate(180deg);
+}
+
+.mobileToolsPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 4px 10px 12px;
+  border-left: 2px solid rgba(255, 255, 255, 0.12);
+  margin-left: 4px;
+}
+
+.mobileToolLink {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 8px;
+  border-radius: var(--radius-md);
+  color: var(--color-on-primary);
+}
+
+.mobileToolLink:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.mobileToolLink .material-symbols-outlined {
+  font-size: 20px;
+  color: var(--color-secondary-container);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.mobileToolTitle {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.mobileToolDescription {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 400;
+  opacity: 0.75;
+  line-height: 1.4;
+  margin-top: 2px;
+}
+
+.mobileDivider {
+  margin: 14px 0;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, .15);
+}
+
+.mobileButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #3B82F6;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.mobileButtonOutline {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, .2);
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.accountButton {
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.accountButton:hover {
+  background: transparent;
+}
+
+.accountButton:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.accountIcon {
+  font-family: "Material Symbols Outlined";
+  font-size: 32px;
+  color: white;
+  /* or #2563eb if you want blue */
+  background: transparent;
+  line-height: 1;
+}
+
+@media (min-width:768px) {
+  .mobileNav {
+    display: none;
+  }
+}
